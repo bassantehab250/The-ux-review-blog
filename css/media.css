@@ -1,0 +1,577 @@
+@media (max-width: 992px) {
+  .links ul li {
+    opacity: 0;
+  }
+  .nav button {
+    opacity: 0;
+  }
+  .nav .logo {
+    font-size: 40px;
+  }
+  /* session 1 */
+  .grand {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .topic .t1 p {
+    width: 200px;
+    font-size: 20px;
+  }
+  .topic .title {
+    font-size: 40px;
+    width: 60%;
+    font-weight: 900;
+  }
+  .p1 {
+    width: 95%;
+    font-size: 27px;
+  }
+  .put button {
+    width: 25%;
+    margin-top: 30px;
+    font-size: 17px;
+  }
+  button img {
+    width: 25px;
+    height: 25px;
+  }
+  .photo {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    width: 90%;
+    transform: none;
+  }
+  /* session 2 */
+  .card-left {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .cards {
+    display: flex;
+    flex-direction: column;
+  }
+  .card-right {
+    width: 90%;
+    margin: auto;
+  }
+  .head .photo-1 {
+    width: 25%;
+    margin: 10px;
+  }
+  .head {
+    display: flex;
+    flex-direction: column;
+  }
+  .content h3 {
+    font-size: 30px;
+    color: #000000;
+    margin: 10px;
+  }
+  .content .par {
+    font-size: 20px;
+  }
+  .time span {
+    display: flex;
+    justify-content: center;
+
+    font-size: 18px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .time {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: row;
+  }
+  .time img {
+    width: 40px;
+    height: 40px;
+    display: flex;
+  }
+  .top h3 {
+    font-size: 40px;
+    margin-left: 35px;
+    font-weight: 800;
+  }
+  .midle span {
+    font-size: 40px;
+  }
+  .midle h4 {
+    font-size: 30px;
+    margin: 0px 10px 5px 0;
+    color: #000000;
+    font-weight: 600;
+  }
+  .top p {
+    font-size: 20px;
+  }
+  .bottom h3 {
+    font-size: 40px;
+    margin-left: 35px;
+    font-weight: 800;
+  }
+  .bottom div {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .title-1 h2 {
+    font-weight: 800;
+    font-size: 50px;
+    color: #000000;
+  }
+  .t2 p {
+    opacity: 0;
+  }
+  /* session 3 */
+  .title-2 h2 {
+    font-size: 70px;
+    font-weight: 900;
+    margin-bottom: 0px;
+  }
+  .title-2 p {
+    font-size: 30px;
+    font-weight: 600;
+    color: #525252;
+  }
+  .cart-s {
+    width: 90%;
+    margin: auto;
+  }
+  .carts {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .cart-s .two h3 {
+    font-size: 60px;
+    font-weight: 800;
+  }
+  .cart-s .two h4 {
+    font-size: 30px;
+  }
+  .cart-s .two p {
+    font-size: 30px;
+  }
+  .cart-s .three img {
+    width: 40px;
+    height: 40px;
+    border: 30px solid #000000;
+  }
+  .shape {
+    margin: 40px;
+  }
+  .load button {
+    width: 50%;
+    font-size: 30px;
+    font-weight: 700;
+  }
+  /* session 4 */
+
+  .feedback-end {
+    display: flex;
+    flex-direction: column;
+  }
+  .review-left {
+    width: 95%;
+    margin-left: 30px;
+    margin: auto;
+  }
+  .title-sub h3 {
+    font-size: 35px;
+  }
+  .topic-3 p {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .order1 span img {
+    width: 30px;
+    height: 30px;
+  }
+  .order1 p {
+    font-size: 20px;
+    font-weight: 600;
+  }
+  .join button {
+    width: 40%;
+    font-size: 20px;
+    font-weight: 700;
+  }
+  .review-right {
+    width: 95%;
+    margin: auto;
+  }
+  .title-s h3 {
+    font-size: 40px;
+    font-weight: 800;
+  }
+  .quote p {
+    font-size: 20px;
+    font-weight: 500;
+  }
+  .information img {
+    width: 50px;
+    height: 50px;
+  }
+  .information div h4 {
+    font-size: 25px;
+  }
+  .information div p {
+    font-size: 20px;
+  }
+  /* session 5 */
+
+  .footer-head {
+    display: flex;
+    flex-direction: column;
+  }
+  .head-foot {
+    width: 100%;
+  }
+  .icon-foot img {
+    width: 40px;
+    height: 40px;
+  }
+  .icon-foot h3 {
+    font-size: 40px;
+    font-weight: 800;
+  }
+  .quote-1 {
+    font-size: 25px;
+  }
+  .mid-foot h4,
+  .mid-foot2 h4 {
+    font-size: 30px;
+  }
+  .mid-foot ul li a {
+    font-size: 25px;
+  }
+  .mid-foot2 {
+    width: 100%;
+  }
+  .mid-foot2 p {
+    font-size: 20px;
+    margin-left: 30px;
+  }
+  form input {
+    font-size: 30px;
+    width: 90%;
+    margin: 30px;
+  }
+  form button {
+    font-size: 20px;
+    width: 90%;
+    margin: 0px 45px;
+  }
+  .end-foot {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .end-p {
+    font-size: 20px;
+  }
+  .end-foot ul li a {
+    font-size: 18px;
+    display: flex;
+    gap: 30px;
+    margin: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav button {
+    opacity: 0;
+  }
+  .nav .logo {
+    font-size: 40px;
+  }
+  /* session 1 */
+  .grand {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .topic .t1 p {
+    width: 300px;
+    font-size: 30px;
+  }
+  .topic .title {
+    font-size: 45px;
+    width: 60%;
+    font-weight: 1000;
+  }
+  .p1 {
+    width: 95%;
+    font-size: 40px;
+  }
+  .put button {
+    width: 45%;
+    margin-top: 30px;
+    font-size: 40px;
+  }
+  button img {
+    width: 40px;
+    height: 40px;
+  }
+  .photo {
+    margin-top: 20px;
+    margin-bottom: 50px;
+    width: 90%;
+    transform: none;
+  }
+  /* session 2 */
+  .card-left {
+    width: 100%;
+    box-sizing: border-box;
+  }
+  .cards {
+    display: flex;
+    flex-direction: column;
+  }
+  .card-right {
+    width: 90%;
+    margin: auto;
+  }
+  .head .photo-1 {
+    width: 40%;
+    margin: 10px;
+  }
+  .head {
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    border: 4px solid #000000;
+    padding: 20px;
+    box-shadow: 4px 4px #000000;
+    margin: 20px;
+    background-color: white;
+    transition: all 0.2s ease;
+  }
+  .content h3 {
+    font-size: 60px;
+    color: #000000;
+    margin: 10px;
+  }
+  .content .par {
+    font-size: 50px;
+  }
+  .time span {
+    display: flex;
+    justify-content: center;
+
+    font-size: 45px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .time {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .time img {
+    width: 40px;
+    height: 40px;
+    display: flex;
+  }
+  .top h3 {
+    font-size: 60px;
+    margin-left: 35px;
+    font-weight: 800;
+  }
+  .midle span {
+    font-size: 80px;
+    font-weight: 800;
+    margin-left: 35px;
+    color: #fb2c36;
+  }
+  span.num2 {
+    color: #2b7fff;
+  }
+  span.num3 {
+    color: #ad46ff;
+  }
+  .midle h4 {
+    font-size: 45px;
+    margin: 0px 10px 5px 0;
+    color: #000000;
+    font-weight: 600;
+  }
+  .top p {
+    margin-top: 0;
+    margin-left: 90px;
+    font-size: 40px;
+    font-weight: 700;
+    color: #525252;
+  }
+  .bottom h3 {
+    font-size: 60px;
+    margin-left: 35px;
+    font-weight: 800;
+  }
+  .bottom div {
+    font-size: 50px;
+    font-weight: 600;
+  }
+  .title-1 h2 {
+    font-weight: 800;
+    font-size: 80px;
+    color: #000000;
+  }
+  .t2 p {
+    opacity: 0;
+  }
+  /* session 3 */
+  .title-2 h2 {
+    font-size: 70px;
+    font-weight: 900;
+    margin-bottom: 0px;
+  }
+  .title-2 p {
+    font-size: 30px;
+    font-weight: 600;
+    color: #525252;
+  }
+  .cart-s {
+    width: 90%;
+    margin: auto;
+  }
+  .carts {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+  .cart-s .two h3 {
+    font-size: 60px;
+    font-weight: 800;
+  }
+  .cart-s .two h4 {
+    font-size: 30px;
+  }
+  .cart-s .two p {
+    font-size: 30px;
+  }
+  .cart-s .three img {
+    width: 40px;
+    height: 40px;
+    border: 30px solid #000000;
+  }
+  .shape {
+    margin: 40px;
+  }
+  .load button {
+    width: 50%;
+    font-size: 30px;
+    font-weight: 700;
+  }
+  /* session 4 */
+
+  .feedback-end {
+    display: flex;
+    flex-direction: column;
+  }
+  .review-left {
+    width: 95%;
+    margin-left: 30px;
+    margin: auto;
+  }
+  .title-sub h3 {
+    font-size: 60px;
+  }
+  .topic-3 p {
+    font-size: 40px;
+    font-weight: 600;
+  }
+  .order1 span img {
+    width: 50px;
+    height: 50px;
+  }
+  .order1 p {
+    font-size: 40px;
+    font-weight: 600;
+  }
+  .join button {
+    width: 50%;
+    font-size: 30px;
+    font-weight: 700;
+  }
+  .review-right {
+    width: 95%;
+    margin: auto;
+  }
+  .title-s h3 {
+    font-size: 40px;
+    font-weight: 800;
+  }
+  .quote p {
+    font-size: 40px;
+    font-weight: 500;
+  }
+  .information img {
+    width: 80px;
+    height: 80px;
+  }
+  .information div h4 {
+    font-size: 30px;
+  }
+  .information div p {
+    font-size: 25px;
+  }
+  /* session 5 */
+
+  .footer-head {
+    display: flex;
+    flex-direction: column;
+  }
+  .head-foot {
+    width: 100%;
+  }
+  .icon-foot img {
+    width: 60px;
+    height: 60px;
+  }
+  .icon-foot h3 {
+    font-size: 60px;
+    font-weight: 800;
+  }
+  .quote-1 {
+    font-size: 34px;
+  }
+  .mid-foot h4,
+  .mid-foot2 h4 {
+    font-size: 40px;
+  }
+  .mid-foot ul li a {
+    font-size: 35px;
+  }
+  .mid-foot2 {
+    width: 100%;
+  }
+  .mid-foot2 p {
+    font-size: 34px;
+  }
+  form input {
+    font-size: 30px;
+    width: 90%;
+    margin: 45px;
+  }
+  form button {
+    font-size: 20px;
+    width: 90%;
+    margin: 0px 45px;
+  }
+  .end-foot {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+  }
+  .end-p {
+    font-size: 30px;
+  }
+  .end-foot ul li a {
+    font-size: 30px;
+    display: flex;
+    gap: 30px;
+    margin: auto;
+  }
+}
